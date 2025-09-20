@@ -1,0 +1,69 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+server/public/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment files
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+!.env.example
+
+# Cache and temp
+.cache/
+.temp/
+tmp/
+temp/
+.eslintcache
+.stylelintcache
+.turbo/
+.local/
+
+# Vite generated config artifacts
+vite.config.ts.*
+vite.config.ts.timestamp-*
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Editors/OS
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+.history/
+*.swp
+*.swo
+*~
+
+# CI/Hosting
+.vercel/
+.netlify/
+
+# Archives
+*.tar.gz
+
+# Local attachments from editor
+attached_assets/
